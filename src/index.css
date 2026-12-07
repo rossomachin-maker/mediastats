@@ -2,28 +2,28 @@
 
 @font-face {
   font-family: "ALS Hauss VF:Regular";
-  src: url("/fonts/ALS_Hauss_VF-Regular.woff2") format("woff2");
+  src: url("../fonts/ALS_Hauss_VF-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
 }
 
 @font-face {
   font-family: "Google Sans Variable:Regular";
-  src: url("/fonts/Google_Sans_Variable-Regular.woff2") format("woff2");
+  src: url("../fonts/Google_Sans_Variable-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
 }
 
 @font-face {
   font-family: "Google Sans:Regular";
-  src: url("/fonts/Google_Sans-Regular.woff2") format("woff2");
+  src: url("../fonts/Google_Sans-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
 }
 
 @font-face {
   font-family: "WB-Font:Regular";
-  src: url("/fonts/WB-Font-Regular.woff2") format("woff2");
+  src: url("../fonts/WB-Font-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
 }

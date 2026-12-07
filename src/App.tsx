@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const asset = (name: string) => `/assets/${name}.svg`;
+const asset = (name: string) => `${import.meta.env.BASE_URL}assets/${name}.svg`;
 
 const icons = {
   logo: asset("03c58"),
@@ -1019,7 +1019,7 @@ function FunnelTrend({ positive = true }: { positive?: boolean }) {
       className="inline-block size-[14px] shrink-0"
       style={{
         backgroundColor: positive ? "#22c55e" : "#ef4444",
-        mask: `url("/assets/${positive ? "50272" : "1ba8a"}.svg") center / contain no-repeat`,
+        mask: `url("${asset(positive ? "50272" : "1ba8a")}") center / contain no-repeat`,
       }}
     />
   );
@@ -1295,7 +1295,7 @@ function ZoneBreakdownPanel({ selected, date, openGroups }: {
                         onClick={() => setExpanded((current) => current.includes(row.name) ? current.filter((name) => name !== row.name) : [...current, row.name])}
                       >
                         <span aria-hidden="true" className="block size-4 shrink-0 bg-black"
-                          style={{ mask: 'url("/assets/eeaa3.svg") center / contain no-repeat', transform: expanded.includes(row.name) ? undefined : "rotate(-90deg)" }} />
+                          style={{ mask: `url("${asset("eeaa3")}") center / contain no-repeat`, transform: expanded.includes(row.name) ? undefined : "rotate(-90deg)" }} />
                         {cell}
                       </button>
                     ) : cell}
@@ -1559,7 +1559,7 @@ function ZonesPanel({ selected, detailMode = null }: {
 }
 
 export default function App() {
-  const [navigationMode, setNavigationMode] = useState<"current" | "concept" | "grouped" | "detail">("detail");
+  const [navigationMode] = useState<"current" | "concept" | "grouped" | "detail">("detail");
   const [conceptSelected, setConceptSelected] = useState<CampaignName[]>(["Вся кампания"]);
   const [groupedSelected, setGroupedSelected] = useState<CampaignName[]>(["Вся кампания"]);
   const [detailLevel, setDetailLevel] = useState<DetailLevel>("campaign");
@@ -1740,20 +1740,6 @@ export default function App() {
             )}
           </div>
         </div>
-        <footer className="mx-6 mt-5 mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#e4e4ea] bg-white px-5 py-4" aria-label="Переключение концептов навигации">
-          <div>
-            <p className="text-[16px] font-medium">Вариант навигации</p>
-            <p className="mt-1 text-[14px] text-[#63616c]">Сравните четыре подхода. Выбор объектов сохраняется отдельно для каждого варианта в этой сессии.</p>
-          </div>
-          <div role="group" aria-label="Вариант навигации" className="flex flex-wrap gap-1 rounded-xl bg-[#f0f0f2] p-1">
-            {([{ value: "current", label: "Концепт 1" }, { value: "concept", label: "Концепт 2" }, { value: "grouped", label: "Концепт 3" }, { value: "detail", label: "Концепт 4" }] as const).map((item) => (
-              <button key={item.value} aria-pressed={navigationMode === item.value} onClick={() => setNavigationMode(item.value)}
-                className={`min-h-11 rounded-lg px-4 text-[14px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9c45fd] ${navigationMode === item.value ? "bg-white text-[#651da6] shadow-sm" : "text-black hover:bg-white"}`}>
-                {item.label}
-              </button>
-            ))}
-          </div>
-        </footer>
       </main>
 
       {editing && (
