@@ -1,4 +1,5 @@
 import { useState } from "react";
+import CampaignList, { type CampaignStatisticsTarget } from "./CampaignList";
 
 const asset = (name: string) => `${import.meta.env.BASE_URL}assets/${name}.svg`;
 
@@ -287,7 +288,7 @@ function Icon({ src, className = "" }: { src: string; className?: string }) {
   return <img className={`icon ${className}`} src={src} alt="" />;
 }
 
-function AppHeader() {
+function AppHeader({ onCampaignsClick }: { onCampaignsClick?: () => void }) {
   const [companyOpen, setCompanyOpen] = useState(false);
   const [activeNav, setActiveNav] = useState("Кампании");
   return (
@@ -302,7 +303,10 @@ function AppHeader() {
           <button
             key={item}
             className={activeNav === item ? "active" : ""}
-            onClick={() => setActiveNav(item)}
+            onClick={() => {
+              setActiveNav(item);
+              if (item === "Кампании") onCampaignsClick?.();
+            }}
           >
             {item}
             {item === "Статистика" && <span className="badge green">Label</span>}
@@ -1558,13 +1562,33 @@ function ZonesPanel({ selected, detailMode = null }: {
   );
 }
 
-export default function App() {
+function StatisticsDashboard({
+  onCampaignsClick,
+  initialTarget,
+}: {
+  onCampaignsClick: () => void;
+  initialTarget: CampaignStatisticsTarget;
+}) {
+  const initialDetailLevel: DetailLevel =
+    initialTarget.type === "group"
+      ? "groups"
+      : initialTarget.type === "creative"
+        ? "creatives"
+        : "campaign";
   const [navigationMode] = useState<"current" | "concept" | "grouped" | "detail">("detail");
   const [conceptSelected, setConceptSelected] = useState<CampaignName[]>(["Вся кампания"]);
   const [groupedSelected, setGroupedSelected] = useState<CampaignName[]>(["Вся кампания"]);
-  const [detailLevel, setDetailLevel] = useState<DetailLevel>("campaign");
-  const [detailGroups, setDetailGroups] = useState<GroupName[]>(Object.keys(groupCreatives) as GroupName[]);
-  const [detailCreatives, setDetailCreatives] = useState<CampaignName[]>(Object.values(groupCreatives).flat());
+  const [detailLevel, setDetailLevel] = useState<DetailLevel>(initialDetailLevel);
+  const [detailGroups, setDetailGroups] = useState<GroupName[]>(
+    initialTarget.type === "group"
+      ? [initialTarget.name as GroupName]
+      : Object.keys(groupCreatives) as GroupName[],
+  );
+  const [detailCreatives, setDetailCreatives] = useState<CampaignName[]>(
+    initialTarget.type === "creative"
+      ? [initialTarget.name as CampaignName]
+      : Object.values(groupCreatives).flat(),
+  );
   const [campaignOpen, setCampaignOpen] = useState(false);
   const [openGroups, setOpenGroups] = useState<GroupName[]>([]);
   const [selected, setSelected] = useState<CampaignName[]>(["Вся кампания"]);
@@ -1633,7 +1657,7 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <AppHeader />
+      <AppHeader onCampaignsClick={onCampaignsClick} />
       <main>
         <div className="campaign-header">
           <div>
@@ -1768,5 +1792,26 @@ export default function App() {
         </div>
       )}
     </div>
+  );
+}
+
+export default function App() {
+  const [screen, setScreen] = useState<"campaigns" | "statistics">("campaigns");
+  const [statisticsTarget, setStatisticsTarget] = useState<CampaignStatisticsTarget>({
+    type: "campaign",
+  });
+
+  return screen === "campaigns" ? (
+    <CampaignList
+      onOpenStatistics={(target) => {
+        setStatisticsTarget(target);
+        setScreen("statistics");
+      }}
+    />
+  ) : (
+    <StatisticsDashboard
+      initialTarget={statisticsTarget}
+      onCampaignsClick={() => setScreen("campaigns")}
+    />
   );
 }
