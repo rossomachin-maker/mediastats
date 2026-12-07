@@ -1,0 +1,28 @@
+{
+  "resolved": [
+    {
+      "family": "WB-Font",
+      "style": "Regular",
+      "font_style": "normal",
+      "font_weight": 400,
+      "format": "woff2",
+      "location": {
+        "type": "file",
+        "value": "https://s3-alpha-sig.figma.com/font/954380/239f3f7496e0014efccd0b961b86c3f69af4e8c1?Expires=1796601600&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=UcihKrYg~yRiQGnweHZib5BjX~1fceddtU9YiWIbF052DPeGjcpJ7PKg~Imgk0mkuOo0qmzGDf-WUHl~JA27Z5j5Gp7wrEwa2S-a804GiuE1raY~8lNkhaQgxHZb49byxV~dN-DCDSP8hRVLpffjXGfp04j~O7Qfd~TLYYemYLInHIkIBKDeJkRJ6uJAOMF6bqJPZy4PhrCSkndn23KM1rHvIYxb5Hz84aFhXoEmx63-WCEd0AMheyFMa9kUc5TC5reWZQXcvO43a6tQmJJME-dVdO2HALALLttolFy3nB9dBxc5SafIFokX2FpbFj-mlpNlWVcUgSINmJ3HsIplGw__"
+      },
+      "path": "public/fonts/WB-Font-Regular.woff2"
+    }
+  ],
+  "blocked": [
+    {
+      "family": "Google Sans Variable",
+      "style": "Medium",
+      "reason": "not_found"
+    },
+    {
+      "family": "Google Sans",
+      "style": "Medium",
+      "reason": "not_found"
+    }
+  ]
+}

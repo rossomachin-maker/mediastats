@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="layer_icon_pseudo">
+<g id="Checkbox-Use/Priority/MD" clip-path="url(#clip0_0_2527)">
+<g id="layer-checkbox">
+<mask id="path-1-inside-1_0_2527" fill="white">
+<path d="M0 6C0 2.68629 2.68629 0 6 0H14C17.3137 0 20 2.68629 20 6V14C20 17.3137 17.3137 20 14 20H6C2.68629 20 0 17.3137 0 14V6Z"/>
+</mask>
+<path d="M0 6C0 2.68629 2.68629 0 6 0H14C17.3137 0 20 2.68629 20 6V14C20 17.3137 17.3137 20 14 20H6C2.68629 20 0 17.3137 0 14V6Z" fill="#9C45FD"/>
+<path d="M6 0V2.5H14V0V-2.5H6V0ZM20 6H17.5V14H20H22.5V6H20ZM14 20V17.5H6V20V22.5H14V20ZM0 14H2.5V6H0H-2.5V14H0ZM6 20V17.5C4.067 17.5 2.5 15.933 2.5 14H0H-2.5C-2.5 18.6944 1.30558 22.5 6 22.5V20ZM20 14H17.5C17.5 15.933 15.933 17.5 14 17.5V20V22.5C18.6944 22.5 22.5 18.6944 22.5 14H20ZM14 0V2.5C15.933 2.5 17.5 4.067 17.5 6H20H22.5C22.5 1.30558 18.6944 -2.5 14 -2.5V0ZM6 0V-2.5C1.30558 -2.5 -2.5 1.30558 -2.5 6H0H2.5C2.5 4.067 4.067 2.5 6 2.5V0Z" fill="#9C45FD" mask="url(#path-1-inside-1_0_2527)"/>
+<g id=".only-dev-checkbox-icon">
+<path id="icon" d="M6 10.0069L7.36447 11.6443C7.90837 12.297 8.18031 12.6233 8.50045 12.7319C8.78097 12.827 9.08676 12.815 9.35896 12.6982C9.66961 12.5649 9.91515 12.2182 10.4062 11.525L14 6.45139" stroke-width="1.6" stroke-linecap="round" stroke="white"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_2527">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>

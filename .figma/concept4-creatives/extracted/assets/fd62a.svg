@@ -1,0 +1,33 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="layer-expander">
+<g id="&#226;&#157;&#150; RITM-Symbol-Action/Disclosure" clip-path="url(#clip0_0_5823)">
+<g id="action-icon">
+<mask id="mask0_0_5823" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="-1" width="16" height="17">
+<g id="layer_icon_pseudo">
+<g id="&#226;&#157;&#150; RITM-TypographyIcon-chevron-forward">
+<circle id="layer-outline-shape" cx="5e-05" cy="5e-05" r="5e-05" fill="black"/>
+<line id="layer-outline-stroke-large" x1="1.15" y1="-0.00301606" x2="1.15" y2="-0.00291606" stroke-width="2.3" stroke="black"/>
+<path id="layer-outline-stroke" d="M5.66667 12.6667L10.2202 8.11314C10.2598 8.07354 10.2796 8.05373 10.287 8.0309C10.2935 8.01082 10.2935 7.98918 10.287 7.9691C10.2796 7.94627 10.2598 7.92646 10.2202 7.88686L5.66667 3.33333" stroke-width="1.5" stroke-linecap="round" stroke="#FF8000"/>
+<line id="layer-outline-stroke_2" x1="0.749997" y1="-0.00196699" x2="0.749998" y2="-0.00186699" stroke-width="1.5" stroke="black"/>
+<line id="layer-outline-stroke_3" x1="0.749997" y1="-0.00196699" x2="0.749998" y2="-0.00186699" stroke-width="1.5" stroke="black"/>
+<line id="layer-outline-stroke_4" x1="0.749997" y1="-0.00196699" x2="0.749998" y2="-0.00186699" stroke-width="1.5" stroke="black"/>
+<line id="layer-outline-stroke-small" x1="0.549998" y1="-0.00144246" x2="0.549998" y2="-0.00134246" stroke-width="1.1" stroke="black"/>
+<g id="&#226;&#157;&#150; RITM Lottie-Event">
+<g id="lottie-dot-pseudo">
+</g>
+</g>
+</g>
+</g>
+</mask>
+<g mask="url(#mask0_0_5823)">
+<rect id="layer_color_pseudo" width="16" height="16" fill="black"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_5823">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>

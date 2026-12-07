@@ -1,0 +1,40 @@
+{
+  "resolved": [
+    {
+      "family": "Google Sans Variable",
+      "style": "Regular",
+      "font_style": "normal",
+      "font_weight": 400,
+      "format": "woff2",
+      "location": {
+        "type": "file",
+        "value": "https://s3-alpha-sig.figma.com/font/3459418/482f16797bab7beb7c1612c50b1cb6b2292e8806?Expires=1796601600&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=qNJXc93BiGEPxlXIR-hK-U1pdLlgYkvNEmbdhstqVe3p1j-mFvZstEUS27V7CQekkE2VDDtsVgBdJCdJwE-xyuVYNcJYx0EFuKXU6vEsvNA97jz1v5i1tVnLLk64Spf1uNpUxyiwM5RyLu4MajqQ71erW~wIu3-DQKuBYcevKl0pRhwvzZhLsZFlqf7kxEM~JVUKk-uGg0iongvNf3GGDOJUTc0JnMrEPgtr0Z25ZOSOrKF-LjPKSQ6~JYKAtM6AwLFBPXhmBo~cp9gIxNm10M-WCkO9PUdMzTGe9VVdNY0vhhoYWDaqTdScCMW9x4Dk3kgfpnJC2vRBq3qX1ft2wA__"
+      },
+      "path": "public/fonts/Google_Sans_Variable-Regular.woff2"
+    },
+    {
+      "family": "WB-Font",
+      "style": "Regular",
+      "font_style": "normal",
+      "font_weight": 400,
+      "format": "woff2",
+      "location": {
+        "type": "file",
+        "value": "https://s3-alpha-sig.figma.com/font/954380/239f3f7496e0014efccd0b961b86c3f69af4e8c1?Expires=1796601600&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=UcihKrYg~yRiQGnweHZib5BjX~1fceddtU9YiWIbF052DPeGjcpJ7PKg~Imgk0mkuOo0qmzGDf-WUHl~JA27Z5j5Gp7wrEwa2S-a804GiuE1raY~8lNkhaQgxHZb49byxV~dN-DCDSP8hRVLpffjXGfp04j~O7Qfd~TLYYemYLInHIkIBKDeJkRJ6uJAOMF6bqJPZy4PhrCSkndn23KM1rHvIYxb5Hz84aFhXoEmx63-WCEd0AMheyFMa9kUc5TC5reWZQXcvO43a6tQmJJME-dVdO2HALALLttolFy3nB9dBxc5SafIFokX2FpbFj-mlpNlWVcUgSINmJ3HsIplGw__"
+      },
+      "path": "public/fonts/WB-Font-Regular.woff2"
+    }
+  ],
+  "blocked": [
+    {
+      "family": "Google Sans Variable",
+      "style": "Bold",
+      "reason": "not_found"
+    },
+    {
+      "family": "Google Sans Variable",
+      "style": "Medium",
+      "reason": "not_found"
+    }
+  ]
+}

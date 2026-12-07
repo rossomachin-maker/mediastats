@@ -1,0 +1,10 @@
+{
+  "description": "Brings uploaded design mockups to life, helping designers turn static layouts into engaging, interactive experiences.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

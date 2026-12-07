@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="8" height="8.00001" viewBox="0 0 8 8.00001" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id=".only-dev-checkbox-icon">
+<mask id="stroke0_0_4034" fill="white">
+<path d="M0.585787 7.41421C1.17157 8 2.11438 8 4 8C5.88562 8 6.82843 8 7.41422 7.41421C8 6.82843 8 5.88562 8 4C8 2.11438 8 1.17157 7.41421 0.585786C6.82843 0 5.88562 0 4 0C2.11438 0 1.17157 0 0.585786 0.585786C0 1.17157 0 2.11438 0 4C0 5.88562 0 6.82843 0.585787 7.41421Z"/>
+</mask>
+<path id="icon" d="M4 8C2.11438 8 1.17157 8 0.585787 7.41421C0 6.82843 0 5.88562 0 4C0 2.11438 0 1.17157 0.585786 0.585786C1.17157 0 2.11438 0 4 0C5.88562 0 6.82843 0 7.41421 0.585786C8 1.17157 8 2.11438 8 4C8 5.88562 8 6.82843 7.41422 7.41421C6.82843 8 5.88562 8 4 8Z" stroke-width="8" stroke-linecap="round" stroke="black" stroke-opacity="0.32" mask="url(#stroke0_0_4034)"/>
+</g>
+</svg>

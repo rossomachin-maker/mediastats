@@ -1,0 +1,313 @@
+[
+  {
+    "asset": "const assetPathPrefix = \"./assets\";"
+  },
+  {
+    "asset": "const imgRitmTypographyIconArrowUp = `${assetPathPrefix}/6db65.svg`;"
+  },
+  {
+    "text": "Основные метрики",
+    "element": "<p className=\"[word-break:break-word] font-['Google_Sans_Variable:Bold'] font-[554] leading-[28px] relative shrink-0 text-[22.4px] text-black tracking-[0.4px] whitespace-nowrap\" data-node-id=\"I50:6788;182:73208\" style={{ fontVariationSettings: '\"GRAD\" 0' }}>",
+    "parent": "<div className=\"content-stretch flex items-center relative rounded-[10px] shrink-0\" data-node-id=\"I50:6788;182:73207\" data-name=\"title\">"
+  },
+  {
+    "text": "Название",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;40:8975;30:19553\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Название",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis tracking-[0.3px]\" data-node-id=\"I50:6790;40:8975;30:19554\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Расход",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;40:8976;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Расход",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;40:8976;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Показы",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;40:8977;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Показы",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;40:8977;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Охват",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;40:8978;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Охват",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;40:8978;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Клики",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;40:8979;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Клики",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;40:8979;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "CTR",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;40:8980;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "CTR",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;40:8980;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "CPC",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:17742;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "CPC",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:17742;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Корзины Post-click",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;40:8981;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Корзины Post-click",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;40:8981;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Заказы Post-click",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;40:12290;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Заказы Post-click",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;40:12290;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Корзины Post-view",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:18525;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Корзины Post-view",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:18525;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Заказы Post-view",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:18802;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Заказы Post-view",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:18802;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "ДРР",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:19079;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "ДРР",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:19079;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Video started",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:19356;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Video started",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:19356;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Проигрывание 25% ролика",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:19633;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Проигрывание 25% ролика",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:19633;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Проигрывание 50% ролика",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:19910;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Проигрывание 50% ролика",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:19910;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Проигрывание 75% ролика",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:20187;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Проигрывание 75% ролика",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:20187;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Video completed",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:20464;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Video completed",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:20464;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Video paused",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:20741;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Video paused",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:20741;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Video resumed",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:21018;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Video resumed",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:21018;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "ERID",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] min-w-px overflow-hidden relative text-[14px] text-black text-ellipsis text-right tracking-[0.3px]\" data-node-id=\"I50:6790;201:21295;185:42565\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "ERID",
+    "element": "<p className=\"leading-[16px]\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Google_Sans_Variable:Medium'] font-medium justify-center leading-[0] opacity-0 overflow-hidden relative shrink-0 text-[#63616c] text-[14px] text-ellipsis text-right tracking-[0.3px] whitespace-nowrap\" data-node-id=\"I50:6790;201:21295;185:42561\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "Вся кампания",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black tracking-[0.3px]\" data-node-id=\"I50:6791;219:53208;5048:34095;4:2482\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "13 970 ₽",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53209;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "28 000",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53210;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "9 000",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53211;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "588",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53212;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "2.10 %",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53213;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "2.72 ₽",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53214;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "31",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53215;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "8",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53216;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "18",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53217;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "4",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53218;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "8.00 %",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53219;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "21 600",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53220;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "16 200",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53221;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "12 400",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53222;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "9 800",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53223;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "8 200",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53224;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "1 440",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53225;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "1 020",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53226;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  },
+  {
+    "text": "—",
+    "element": "<p className=\"leading-[16px]\" dir=\"auto\">",
+    "parent": "<div className=\"[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-[1_0_0] flex-col font-['Google_Sans_Variable:Regular'] font-[436] justify-center leading-[0] min-w-px relative text-[14px] text-black text-right tracking-[0.3px]\" data-node-id=\"I50:6791;219:53227;5048:34095;4:2486\" style={{ fontVariationSettings: '\"GRAD\" 0, \"opsz\" 18' }}>"
+  }
+]
