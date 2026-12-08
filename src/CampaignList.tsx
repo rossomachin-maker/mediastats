@@ -223,6 +223,50 @@ const rowsByTab: Record<CampaignListTab, Campaign[]> = {
   Креативы: creativeRows,
 };
 
+function CampaignCheckbox({
+  selected = false,
+  intermediate = false,
+  label,
+  onClick,
+}: {
+  selected?: boolean;
+  intermediate?: boolean;
+  label: string;
+  onClick?: () => void;
+}) {
+  const active = selected || intermediate;
+
+  return (
+    <button
+      type="button"
+      className={`campaign-checkbox ${active ? "selected" : ""}`}
+      aria-label={label}
+      aria-pressed={active}
+      onClick={onClick}
+      disabled={!onClick}
+    >
+      <img
+        src={campaignAsset(active ? "99f12" : "47d13")}
+        width="20"
+        height="20"
+        alt=""
+        aria-hidden="true"
+      />
+      {selected && (
+        <img
+          className="campaign-checkbox-check"
+          src={campaignAsset("f8737")}
+          width="20"
+          height="20"
+          alt=""
+          aria-hidden="true"
+        />
+      )}
+      {intermediate && <span className="campaign-checkbox-intermediate" />}
+    </button>
+  );
+}
+
 const headers = [
   "Бюджет",
   "Остаток",
@@ -252,7 +296,11 @@ function HeaderIcon({ name, size = 20 }: { name: string; size?: number }) {
   );
 }
 
-function CampaignsHeader() {
+export function CampaignsHeader({
+  onCampaignsClick,
+}: {
+  onCampaignsClick?: () => void;
+}) {
   return (
     <header className="campaigns-topbar">
       <div className="campaigns-brand">
@@ -266,7 +314,7 @@ function CampaignsHeader() {
         <HeaderIcon name="d9cab" size={16} />
       </div>
       <nav className="campaigns-main-nav" aria-label="Основная навигация">
-        <button className="active">Кампании</button>
+        <button className="active" onClick={onCampaignsClick}>Кампании</button>
         <button className="has-label">
           Статистика <span className="campaigns-label">Label</span>
         </button>
@@ -348,9 +396,11 @@ function StatusBadge({ status }: { status: CampaignStatus }) {
 function CampaignActions({
   campaignName,
   onOpenStatistics,
+  onEdit,
 }: {
   campaignName: string;
   onOpenStatistics: () => void;
+  onEdit: () => void;
 }) {
   return (
     <div className="campaign-actions">
@@ -365,7 +415,10 @@ function CampaignActions({
           style={{ maskImage: `url("${campaignAsset("e2604")}")` }}
         />
       </button>
-      <button aria-label={`Редактировать кампанию: ${campaignName}`}>
+      <button
+        aria-label={`Редактировать кампанию: ${campaignName}`}
+        onClick={onEdit}
+      >
         <HeaderIcon name="e0c20" />
       </button>
       <button aria-label={`Другие действия: ${campaignName}`}>
@@ -377,14 +430,44 @@ function CampaignActions({
 
 export default function CampaignList({
   onOpenStatistics,
+  onEditCampaign,
 }: {
-  onOpenStatistics: (target: CampaignStatisticsTarget) => void;
+  onOpenStatistics: (target: CampaignStatisticsTarget, campaignName: string) => void;
+  onEditCampaign: (campaignName: string) => void;
 }) {
   const [query, setQuery] = useState("");
   const [activeTab, setActiveTab] = useState<CampaignListTab>("Кампании");
-  const visibleRows = rowsByTab[activeTab].filter((campaign) =>
-    `${campaign.name} ${campaign.id}`.toLowerCase().includes(query.toLowerCase()),
-  );
+  const [selectedCampaignIndexes, setSelectedCampaignIndexes] = useState<number[]>([]);
+  const selectedCount = selectedCampaignIndexes.length;
+  const rowsForTab = (tab: CampaignListTab) => {
+    const rows = rowsByTab[tab];
+    if (tab === "Кампании") return rows;
+
+    const campaignIndexes =
+      selectedCount > 0
+        ? selectedCampaignIndexes
+        : campaigns.map((_, campaignIndex) => campaignIndex);
+
+    return campaignIndexes.flatMap((campaignIndex) =>
+      rows.map((row, rowIndex) => ({
+        ...row,
+        id: row.id + campaignIndex * 100 + rowIndex,
+      })),
+    );
+  };
+  const activeRows = rowsForTab(activeTab);
+  const visibleRows = activeRows
+    .map((campaign, index) => ({ campaign, index }))
+    .filter(({ campaign }) =>
+      `${campaign.name} ${campaign.id}`.toLowerCase().includes(query.toLowerCase()),
+    );
+  const toggleCampaign = (index: number) =>
+    setSelectedCampaignIndexes((current) =>
+      current.includes(index)
+        ? current.filter((item) => item !== index)
+        : [...current, index],
+    );
+  const allCampaignsSelected = selectedCount === campaigns.length;
   const statisticsTarget = (name: string): CampaignStatisticsTarget =>
     activeTab === "Группы"
       ? { type: "group", name }
@@ -416,7 +499,32 @@ export default function CampaignList({
                 aria-selected={activeTab === tab}
                 onClick={() => setActiveTab(tab)}
               >
-                {tab}
+                <span>{tab}</span>
+                {tab === "Кампании" && selectedCount > 0 ? (
+                  <span className="campaigns-selection-chip">
+                    Выбрано {selectedCount}
+                    <span
+                      role="button"
+                      tabIndex={0}
+                      aria-label="Сбросить выбор кампаний"
+                      onClick={(event) => {
+                        event.stopPropagation();
+                        setSelectedCampaignIndexes([]);
+                      }}
+                      onKeyDown={(event) => {
+                        if (event.key === "Enter" || event.key === " ") {
+                          event.preventDefault();
+                          event.stopPropagation();
+                          setSelectedCampaignIndexes([]);
+                        }
+                      }}
+                    >
+                      <HeaderIcon name="ebb79" size={16} />
+                    </span>
+                  </span>
+                ) : tab !== "Кампании" && selectedCount > 0 ? (
+                  <span className="campaigns-tab-count">{rowsForTab(tab).length}</span>
+                ) : null}
               </button>
             ))}
           </div>
@@ -455,7 +563,16 @@ export default function CampaignList({
               <thead>
                 <tr>
                   <th>
-                    <img src={campaignAsset("47d13")} width="20" height="20" alt="" />
+                    <CampaignCheckbox
+                      selected={allCampaignsSelected}
+                      intermediate={selectedCount > 0 && !allCampaignsSelected}
+                      label={allCampaignsSelected ? "Снять выбор со всех кампаний" : "Выбрать все кампании"}
+                      onClick={() =>
+                        setSelectedCampaignIndexes(
+                          allCampaignsSelected ? [] : campaigns.map((_, index) => index),
+                        )
+                      }
+                    />
                   </th>
                   <th />
                   <th>
@@ -480,10 +597,18 @@ export default function CampaignList({
                 </tr>
               </thead>
               <tbody>
-                {visibleRows.map((campaign, index) => (
-                  <tr key={`${campaign.name}-${campaign.status}-${index}`} className="campaign-row">
+                {visibleRows.map(({ campaign, index }) => (
+                  <tr key={`${campaign.name}-${campaign.status}-${campaign.id}-${index}`} className="campaign-row">
                     <td>
-                      <img src={campaignAsset("47d13")} width="20" height="20" alt="" />
+                      <CampaignCheckbox
+                        selected={activeTab === "Кампании" && selectedCampaignIndexes.includes(index)}
+                        label={`${activeTab === "Кампании" && selectedCampaignIndexes.includes(index) ? "Снять выбор" : "Выбрать"}: ${campaign.name}`}
+                        onClick={
+                          activeTab === "Кампании"
+                            ? () => toggleCampaign(index)
+                            : undefined
+                        }
+                      />
                     </td>
                     <td><CampaignToggle enabled={campaign.enabled} /></td>
                     <td className="campaign-name-cell">
@@ -499,7 +624,15 @@ export default function CampaignList({
                       </div>
                       <CampaignActions
                         campaignName={campaign.name}
-                        onOpenStatistics={() => onOpenStatistics(statisticsTarget(campaign.name))}
+                        onOpenStatistics={() =>
+                          onOpenStatistics(
+                            statisticsTarget(campaign.name),
+                            activeTab === "Кампании"
+                              ? campaign.name
+                              : "Новогодняя распродажа — контекст, AB",
+                          )
+                        }
+                        onEdit={() => onEditCampaign(campaign.name)}
                       />
                     </td>
                     <td className="campaign-type-cell">
@@ -526,7 +659,7 @@ export default function CampaignList({
             </table>
           </div>
           <footer className="campaigns-pagination">
-            <span>Всего {activeTab === "Кампании" ? 85 : rowsByTab[activeTab].length}</span>
+            <span>Всего {activeTab === "Кампании" ? 85 : activeRows.length}</span>
             <button aria-label="Предыдущая страница">‹</button>
             <button className="active">1</button>
             <button>2</button>

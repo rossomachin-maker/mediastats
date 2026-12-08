@@ -1,5 +1,6 @@
 import { useState } from "react";
 import CampaignList, { type CampaignStatisticsTarget } from "./CampaignList";
+import CampaignEdit from "./CampaignEdit";
 
 const asset = (name: string) => `${import.meta.env.BASE_URL}assets/${name}.svg`;
 
@@ -1564,10 +1565,14 @@ function ZonesPanel({ selected, detailMode = null }: {
 
 function StatisticsDashboard({
   onCampaignsClick,
+  onEditCampaign,
   initialTarget,
+  campaignName,
 }: {
   onCampaignsClick: () => void;
+  onEditCampaign: () => void;
   initialTarget: CampaignStatisticsTarget;
+  campaignName: string;
 }) {
   const initialDetailLevel: DetailLevel =
     initialTarget.type === "group"
@@ -1595,10 +1600,9 @@ function StatisticsDashboard({
   const [view, setView] = useState("Сводка");
   const [dateOpen, setDateOpen] = useState(false);
   const [date, setDate] = useState("16.02.2026 – 22.02.2026");
-  const [editing, setEditing] = useState(false);
   const [navigationCollapsed, setNavigationCollapsed] = useState(false);
 
-  const title = "Новогодняя распродажа — контекст, AB";
+  const title = campaignName;
   const displaySelected = navigationMode === "current"
     ? selected
     : navigationMode === "grouped"
@@ -1668,7 +1672,7 @@ function StatisticsDashboard({
               <span>Обновлено 24.11.2026 17:02</span>
             </div>
           </div>
-          <button className="primary-button" onClick={() => setEditing(true)}>
+          <button className="primary-button" onClick={onEditCampaign}>
             <Icon src={icons.edit} /> Редактировать кампанию
           </button>
         </div>
@@ -1766,52 +1770,58 @@ function StatisticsDashboard({
         </div>
       </main>
 
-      {editing && (
-        <div className="modal-backdrop" onMouseDown={() => setEditing(false)}>
-          <div
-            className="modal"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="edit-title"
-            onMouseDown={(e) => e.stopPropagation()}
-          >
-            <h2 id="edit-title">Редактирование кампании</h2>
-            <label>
-              Название
-              <input defaultValue="Новогодняя распродажа — контекст, AB" />
-            </label>
-            <div className="modal-actions">
-              <button className="control-button" onClick={() => setEditing(false)}>
-                Отмена
-              </button>
-              <button className="primary-button" onClick={() => setEditing(false)}>
-                Сохранить
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
     </div>
   );
 }
 
 export default function App() {
-  const [screen, setScreen] = useState<"campaigns" | "statistics">("campaigns");
+  type Screen = "campaigns" | "statistics" | "edit";
+  const [screen, setScreen] = useState<Screen>("campaigns");
+  const [previousScreen, setPreviousScreen] = useState<Exclude<Screen, "edit">>("campaigns");
+  const [campaignName, setCampaignName] = useState("Новогодняя распродажа — контекст, AB");
   const [statisticsTarget, setStatisticsTarget] = useState<CampaignStatisticsTarget>({
     type: "campaign",
   });
 
-  return screen === "campaigns" ? (
-    <CampaignList
-      onOpenStatistics={(target) => {
-        setStatisticsTarget(target);
-        setScreen("statistics");
-      }}
-    />
-  ) : (
+  const openEdit = (name: string, from: Exclude<Screen, "edit">) => {
+    setCampaignName(name);
+    setPreviousScreen(from);
+    setScreen("edit");
+  };
+
+  if (screen === "campaigns") {
+    return (
+      <CampaignList
+        onOpenStatistics={(target, name) => {
+          setStatisticsTarget(target);
+          setCampaignName(name);
+          setScreen("statistics");
+        }}
+        onEditCampaign={(name) => openEdit(name, "campaigns")}
+      />
+    );
+  }
+
+  if (screen === "edit") {
+    return (
+      <CampaignEdit
+        campaignName={campaignName}
+        onBack={() => setScreen(previousScreen)}
+        onCampaignsClick={() => setScreen("campaigns")}
+        onStatisticsClick={() => {
+          setStatisticsTarget({ type: "campaign" });
+          setScreen("statistics");
+        }}
+      />
+    );
+  }
+
+  return (
     <StatisticsDashboard
+      campaignName={campaignName}
       initialTarget={statisticsTarget}
       onCampaignsClick={() => setScreen("campaigns")}
+      onEditCampaign={() => openEdit(campaignName, "statistics")}
     />
   );
 }
